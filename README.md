@@ -10,11 +10,11 @@
 
 ### 👋 Hi, I'm Mahmoud Habashi · أهلاً، أنا محمود حبشي
 
-I build **free, bilingual web tools** that run entirely in the browser — no sign-up, no ads, no tracking. Every project works in **Arabic and English** with one click, and saves your progress on your own device.
+I build **free, bilingual tools** for learning, daily focus and office work — web apps, installable PWAs and Android/desktop apps, with no ads and no tracking. Every project works in **Arabic and English** with one click, and saves your progress on your own device.
 
 <div dir="rtl">
 
-أبني **أدوات ويب مجانية بالعربي والإنجليزي** تعمل بالكامل في المتصفح، بدون تسجيل ولا إعلانات ولا تتبّع. كل مشروع يتحوّل بين العربي والإنجليزي بضغطة زر، ويحفظ تقدّمك على جهازك.
+أبني **أدوات مجانية بالعربية والإنجليزية** للتعلّم والتركيز اليومي وأعمال المكتب: تطبيقات ويب وتطبيقات قابلة للتثبيت على الهاتف وسطح المكتب، بلا إعلانات ولا تتبّع. كل مشروع يتحوّل بين العربي والإنجليزي بضغطة زر، ويحفظ تقدّمك على جهازك.
 
 </div>
 
@@ -45,13 +45,22 @@ I build **free, bilingual web tools** that run entirely in the browser — no si
   </tr>
   <tr>
     <td colspan="2" valign="top">
+      <a href="https://micro4tricks-ai.github.io/office-lab/"><img src="assets/office-lab.png" alt="Office Lab home page in Arabic" width="100%"></a>
+      <h3><a href="https://github.com/micro4tricks-ai/office-lab">Office Lab · المعمل</a></h3>
+      <p>An open-source (AGPL) toolkit for everyday office files: 101 tools for images, PDF, documents, audio, video and data. Browser tools never upload your file; heavy conversions (Office ⇄ PDF, OCR, ebooks) run on an optional Docker server with an HTTP API. Installable as an offline PWA.</p>
+      <p dir="rtl">أدوات مفتوحة المصدر لتحويل ملفات المكاتب ومعالجتها: ١٠١ أداة للصور وPDF والمستندات والصوت والفيديو والبيانات. أدوات المتصفح لا ترفع ملفك إلى أي مكان، والتحويلات الثقيلة تعمل على خادم Docker اختياري.</p>
+      <p><a href="https://micro4tricks-ai.github.io/office-lab/"><b>Open Office Lab →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>✨ What they share</h3>
       <ul>
         <li>🌐 <b>Arabic ⇄ English</b> with full RTL / LTR layout</li>
-        <li>🔒 <b>Private by default</b> — progress stays in your browser (optional sign-in to sync)</li>
-        <li>⚡ <b>No build step</b> — plain HTML, CSS and JavaScript</li>
-        <li>📱 <b>Mobile first</b> — works on phones, tablets and desktops</li>
-        <li>💸 <b>Free</b> — hosted on GitHub Pages, no paywalls</li>
+        <li>🔒 <b>Private by default</b> — your files and progress stay on your device (optional sign-in to sync)</li>
+        <li>🆓 <b>Free and ad-free</b> — no paywalls, no tracking; the web versions are hosted on GitHub Pages</li>
+        <li>📱 <b>Mobile first</b> — installable PWAs that work on phones, tablets and desktops</li>
+        <li>📖 <b>Open source</b> — read the code, report a problem or send an idea</li>
       </ul>
     </td>
   </tr>
@@ -67,6 +76,11 @@ I build **free, bilingual web tools** that run entirely in the browser — no si
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri">
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2">
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
