@@ -25,13 +25,13 @@ I build **free, bilingual tools** for learning, daily focus and office work — 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://micro4tricks-ai.github.io/muslim-todo-list/"><img src="assets/mihrab.png" alt="Mihrab on a computer: three arches with the clock, the next prayer and the Mushaf"></a>
-      <h3><img src="https://raw.githubusercontent.com/micro4tricks-ai/muslim-todo-list/main/docs/logo.svg" width="28" height="28" align="absmiddle" alt=""> <a href="https://github.com/micro4tricks-ai/muslim-todo-list">Mihrab · محراب</a></h3>
+      <a href="https://micro4tricks-ai.github.io/mihrab/"><img src="assets/mihrab.png" alt="Mihrab on a computer: three arches with the clock, the next prayer and the Mushaf"></a>
+      <h3><img src="https://raw.githubusercontent.com/micro4tricks-ai/mihrab/main/docs/logo.svg" width="28" height="28" align="absmiddle" alt=""> <a href="https://github.com/micro4tricks-ai/mihrab">Mihrab · محراب</a></h3>
       <p>The Quran with tafsir and recitation, 177 Quran radio stations and 241 reciters, ad-free live TV from Makkah and Madinah, a library of 171 books, the adhan on time, adhkar, qibla, Ramadan, a Hijri calendar with Sunnah reminders, and tasks and focus around the prayers. Free, no ads; six languages; Android, Windows, Mac and Linux apps, and any browser.</p>
       <p dir="rtl">المصحف بالتفسير والتلاوة، و١٧٧ إذاعة قرآن و٢٤١ قارئاً، والبث المباشر من الحرمين بلا إعلانات، ومكتبة من ١٧١ كتاباً، والأذان في وقته، والأذكار، والقبلة، ورمضان، والتقويم الهجري بتنبيهات السنن، والمهام والتركيز حول الصلاة. مجاني بلا إعلانات، بست لغات، على أندرويد وويندوز وماك ولينكس — صدقة جارية.</p>
       <p>
-        <a href="https://micro4tricks-ai.github.io/muslim-todo-list/"><b>Open the app →</b></a> ·
-        <a href="https://github.com/micro4tricks-ai/muslim-todo-list/releases/latest">Android, Windows, Mac, Linux</a>
+        <a href="https://micro4tricks-ai.github.io/mihrab/"><b>Open the app →</b></a> ·
+        <a href="https://github.com/micro4tricks-ai/mihrab/releases/latest">Android, Windows, Mac, Linux</a>
       </p>
     </td>
     <td width="50%" valign="top">
