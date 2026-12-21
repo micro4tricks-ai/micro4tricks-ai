@@ -44,11 +44,11 @@ I build **free, bilingual tools** for learning, daily focus and office work — 
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://micro4tricks-ai.github.io/office-lab/"><img src="assets/office-lab.png" alt="Office Lab home page in Arabic" width="100%"></a>
-      <h3><a href="https://github.com/micro4tricks-ai/office-lab">Office Lab · المعمل</a></h3>
-      <p>An open-source (AGPL) toolkit for everyday office files: 101 tools for images, PDF, documents, audio, video and data. Browser tools never upload your file; heavy conversions (Office ⇄ PDF, OCR, ebooks) run on an optional Docker server with an HTTP API. Installable as an offline PWA.</p>
-      <p dir="rtl">أدوات مفتوحة المصدر لتحويل ملفات المكاتب ومعالجتها: ١٠١ أداة للصور وPDF والمستندات والصوت والفيديو والبيانات. أدوات المتصفح لا ترفع ملفك إلى أي مكان، والتحويلات الثقيلة تعمل على خادم Docker اختياري.</p>
-      <p><a href="https://micro4tricks-ai.github.io/office-lab/"><b>Open Office Lab →</b></a></p>
+      <a href="https://github.com/micro4tricks-ai/office-lab"><img src="assets/rozma.png" alt="Rozma trial build on Windows: colourful tool icons grouped by task, in Arabic" width="100%"></a>
+      <h3><img src="assets/rozma-logo.svg" width="28" height="28" align="absmiddle" alt=""> <a href="https://github.com/micro4tricks-ai/office-lab">Rozma · روزمة</a> <sub>(formerly Office Lab · المعمل)</sub></h3>
+      <p>A free, open-source (AGPL) app for everyday office files, for <b>Windows, Linux and Android</b>. It runs <b>offline, with no account</b>, and never uploads your files: PDF (merge, split, sign, fill forms, compress, protect), Arabic and English OCR, a camera scanner that makes PDFs, images, Excel, Word and CSV, audio and video, plus office helpers such as amounts in Arabic words, Hijri dates and QR codes. Over 100 tools. <b>In development</b>: trial builds run on Windows 11, Ubuntu and Android; the first release will appear on the Releases page.</p>
+      <p dir="rtl">برنامج مجاني ومفتوح المصدر لملفات المكاتب على <b>ويندوز ولينكس وأندرويد</b>، يعمل <b>دون إنترنت ودون حساب</b> ولا يرفع ملفاتك إلى أي مكان: PDF (دمج وتقسيم وتوقيع وتعبئة نماذج وضغط وحماية)، والتعرّف على النص العربي والإنجليزي، وماسح بالكاميرا ينتج PDF، والصور وExcel وWord والصوت والفيديو، وأدوات مكتبية كالتفقيط والتاريخ الهجري. <b>قيد التطوير</b>، والنسخ التجريبية تعمل على ويندوز ولينكس وأندرويد.</p>
+      <p><a href="https://github.com/micro4tricks-ai/office-lab"><b>Follow the project →</b></a> · <a href="https://github.com/micro4tricks-ai/office-lab/releases">Releases</a></p>
     </td>
   </tr>
   <tr>
@@ -57,8 +57,8 @@ I build **free, bilingual tools** for learning, daily focus and office work — 
       <ul>
         <li>🌐 <b>Arabic ⇄ English</b> with full RTL / LTR layout</li>
         <li>🔒 <b>Private by default</b> — your files and progress stay on your device (optional sign-in to sync)</li>
-        <li>🆓 <b>Free and ad-free</b> — no paywalls, no tracking; the web versions are hosted on GitHub Pages</li>
-        <li>📱 <b>Mobile first</b> — installable PWAs that work on phones, tablets and desktops</li>
+        <li>🆓 <b>Free and ad-free</b> — no paywalls, no tracking; apps on GitHub Releases, web versions on GitHub Pages</li>
+        <li>📱 <b>On every device</b> — Android, Windows, Linux and Mac apps, and installable web apps for any browser</li>
         <li>📖 <b>Open source</b> — read the code, report a problem or send an idea</li>
       </ul>
     </td>
@@ -77,6 +77,8 @@ I build **free, bilingual tools** for learning, daily focus and office work — 
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="Svelte">
+  <img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" alt="Electron">
   <img src="https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=white" alt="Tauri">
   <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
   <img src="https://img.shields.io/badge/Cloudflare%20R2-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare R2">
