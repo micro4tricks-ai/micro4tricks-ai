@@ -97,13 +97,13 @@ Four free courses: n8n automation, Python, JavaScript and the web, and technical
 
 <a href="https://github.com/micro4tricks-ai/free-toolkit"><img src="assets/free-toolkit.webp" width="100%" alt="Free Toolkit in English with the dark theme and in Arabic with the light theme: 14 pages of free Windows programs, each on a card with its version, size and license"></a>
 
-Build one disc with more than 270 free Windows programs, then set up any PC without internet: pick what you want and it installs by itself. Type the name of a paid program to see what can replace it. Every file comes from its publisher and is checked before it is installed.
+Build one disc with more than 270 free Windows programs, then set up any PC without internet: pick what you want and it installs by itself. Type the name of a paid program to see what can replace it. Programs are downloaded through Microsoft's WinGet or from their publishers, and every file is verified before it is installed.
 
 **[See how to build your disc](https://github.com/micro4tricks-ai/free-toolkit#english)**
 
 <div dir="rtl">
 
-ابنِ أسطوانة واحدة فيها أكثر من 270 برنامجًا مجانيًا لويندوز، ثم جهّز بها أي حاسوب دون إنترنت: حدّد ما تريد فيُثبَّت تلقائيًا. واكتب اسم برنامج مدفوع لترى ما يغني عنه. كل ملف من ناشره، ويُفحص قبل تثبيته.
+ابنِ أسطوانة واحدة فيها أكثر من 270 برنامجًا مجانيًا لويندوز، ثم جهّز بها أي حاسوب دون إنترنت: حدّد ما تريد فيُثبَّت تلقائيًا. واكتب اسم برنامج مدفوع لترى ما يغني عنه. تُنزَّل البرامج عبر WinGet من Microsoft أو من مواقع ناشريها، ويُتحقَّق من سلامة كل ملف قبل تثبيته.
 
 **[اعرف كيف تبني أسطوانتك](https://github.com/micro4tricks-ai/free-toolkit#العربية)**
 
