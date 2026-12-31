@@ -5,9 +5,9 @@
 </picture>
 </p>
 
-I'm **Mahmoud Habashi**. I make free apps for prayer, study, office work and setting up computers. All of them work in Arabic and English, show no ads and do not track you.
+I'm **Mahmoud Habashi**. I make free apps for prayer, study, office work and setting up computers. All of them work in Arabic and English and show no ads.
 
-<p dir="rtl">أنا <b>محمود حبشي</b>، أصنع برامج مجانية للعبادة والدراسة وأعمال المكتب وتجهيز الحواسيب. تعمل كلها بالعربية والإنجليزية، بلا إعلانات ولا تتبّع.</p>
+<p dir="rtl">أنا <b>محمود حبشي</b>، أصنع برامج مجانية للعبادة والدراسة وأعمال المكتب وتجهيز الحواسيب. تعمل كلها بالعربية والإنجليزية وبلا إعلانات.</p>
 
 <table>
   <tr>
@@ -49,7 +49,7 @@ Prayer times and the adhan that follow you when you travel, the Quran with nine 
 
 <div dir="rtl">
 
-مواقيت الصلاة والأذان تتغيّر معك حين تسافر، والمصحف ومعه تسعة تفاسير وأكثر من 240 قارئًا، ومكتبة فيها 417 كتابًا. وفيه الأذكار والقبلة والتقويم الهجري وإذاعات القرآن والبث المباشر من الحرمين، والمهام ومؤقّت للتركيز. بست لغات.
+في تطبيق «محراب» مواقيت للصلاة والأذان تتغيّر معك حين تسافر، والمصحف ومعه تسعة تفاسير وأكثر من 240 قارئًا، ومكتبة فيها 417 كتابًا. وفي التطبيق أيضًا الأذكار والقبلة والتقويم الهجري وإذاعات القرآن والبث المباشر من الحرمين، والمهام ومؤقّت للتركيز. وهو متاح بست لغات.
 
 **[افتح محراب في متصفحك](https://micro4tricks-ai.github.io/mihrab/)**، أو [نزّله لأندرويد أو ويندوز أو ماك أو لينكس](https://github.com/micro4tricks-ai/mihrab/releases/latest).
 
@@ -67,7 +67,7 @@ More than 100 tools for everyday files. They run on your own device, offline, an
 
 <div dir="rtl">
 
-أكثر من 100 أداة لملفاتك اليومية، تعمل على جهازك دون إنترنت ولا ترفع ملفاتك إلى أي مكان. ادمج ملفات PDF ووقّعها واضغطها واحمها، واستخرج النص العربي والإنجليزي من الأوراق الممسوحة، واجعل هاتفك ماسحًا ضوئيًا، وتعامل مع الصور و Word و Excel والصوت والفيديو. ولا تحتاج إلى حساب.
+أكثر من 100 أداة لملفاتك اليومية، تعمل على جهازك دون إنترنت ولا ترفع ملفاتك إلى أي مكان. ادمج ملفات PDF ووقّعها واضغطها واحمها، واستخرج النص العربي والإنجليزي من الأوراق الممسوحة ضوئيًا، واجعل هاتفك ماسحًا ضوئيًا، وتعامل مع الصور و Word و Excel والصوت والفيديو. ولا تحتاج إلى حساب.
 
 **[نزّل روزمة لويندوز أو لينكس أو أندرويد](https://micro4tricks-ai.github.io/office-lab/ar/download/)**
 
@@ -79,13 +79,13 @@ More than 100 tools for everyday files. They run on your own device, offline, an
 
 <a href="https://micro4tricks-ai.github.io/learn-n8n-english/"><img src="assets/developer-journey.webp" width="100%" alt="Developer Journey: the English home page with the plan of a study day, and an Arabic Python lesson on a phone with its example already run"></a>
 
-Four free courses that start from zero: n8n automation, Python, JavaScript and the web, and technical English. Each one runs for 48 weeks, with a lesson, practice and a short quiz every study day. Python and JavaScript examples run right on the page, and your progress is saved in your browser.
+Four free courses: n8n automation, Python, JavaScript and the web, and technical English. The first three start from zero; the English course starts at level A2, so you need a little English first. Each course runs for 48 weeks, with a lesson, practice and a short quiz every study day. Many of the Python and JavaScript examples run right on the page, and your progress is saved in your browser.
 
 **[Start learning](https://micro4tricks-ai.github.io/learn-n8n-english/)**
 
 <div dir="rtl">
 
-أربع رحلات مجانية تبدأ من الصفر: أتمتة n8n، وبايثون، وجافاسكريبت والويب، والإنجليزية التقنية. مدة كل رحلة 48 أسبوعًا، وفي كل يوم دراسي شرح وتطبيق واختبار قصير. تعمل أمثلة بايثون وجافاسكريبت داخل الصفحة نفسها، ويُحفظ تقدّمك في متصفحك.
+أربع رحلات مجانية: أتمتة n8n، وبايثون، وجافاسكريبت والويب، والإنجليزية التقنية. تبدأ الثلاث الأولى من الصفر، أما رحلة الإنجليزية فتبدأ من المستوى A2، لمن يعرف شيئًا من الإنجليزية. مدة كل رحلة 48 أسبوعًا، وفي كل يوم دراسي شرح وتطبيق واختبار قصير. ويعمل كثير من أمثلة بايثون وجافاسكريبت داخل الصفحة نفسها، ويُحفظ تقدّمك في متصفحك.
 
 **[ابدأ التعلّم](https://micro4tricks-ai.github.io/learn-n8n-english/)**
 
@@ -103,7 +103,7 @@ Build one disc with more than 270 free Windows programs, then set up any PC with
 
 <div dir="rtl">
 
-ابنِ أسطوانة واحدة فيها أكثر من 270 برنامجًا مجانيًا لويندوز، ثم جهّز بها أي حاسوب دون إنترنت: حدّد ما تريد فيُثبَّت وحده. واكتب اسم برنامج مدفوع لترى ما يغني عنه. كل ملف من ناشره، ويُفحص قبل تثبيته.
+ابنِ أسطوانة واحدة فيها أكثر من 270 برنامجًا مجانيًا لويندوز، ثم جهّز بها أي حاسوب دون إنترنت: حدّد ما تريد فيُثبَّت تلقائيًا. واكتب اسم برنامج مدفوع لترى ما يغني عنه. كل ملف من ناشره، ويُفحص قبل تثبيته.
 
 **[اعرف كيف تبني أسطوانتك](https://github.com/micro4tricks-ai/free-toolkit#العربية)**
 
