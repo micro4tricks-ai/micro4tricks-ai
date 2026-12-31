@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512" role="img" aria-label="Mihrab">
+  <!-- Made by tools/build_icons.py -->
+  <rect x="16" y="16" width="480" height="480" rx="110" fill="#FBF4E2"/>
+  <path d="M130 424V264.9A201.6 201.6 0 0 1 256 78A201.6 201.6 0 0 1 382 264.9V424Z" fill="#14594B"/>
+  <path d="M256 276L256 176" stroke="#FBF4E2" stroke-width="28" stroke-linecap="round"/>
+  <path d="M256 276L318 312" stroke="#D99A2B" stroke-width="28" stroke-linecap="round"/>
+</svg>
